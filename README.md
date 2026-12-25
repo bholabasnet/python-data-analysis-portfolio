@@ -1,72 +1,68 @@
-# Data Analytics - 20 Days Learning and Application
-This repository documents my structured 20-days hands-on learning journey in Data Analytics, where I apply Python programming and real-world datasets to build practical analytical skills.
-The goal of this journey is not just writing Python code, but building strong analytical skills in a structured manner.
+# Data Analytics Projects Portfolio
 
+This repository contains a collection of end-to-end Data Analytics projects completed using Python.  
+Each project focuses on real-world datasets and covers the full analytical workflow: data cleaning, exploratory data analysis (EDA), visualization, and insight generation.
+
+## Projects
+### 1. Netflix Content Analysis  
+**Status:** Completed  
+
+End-to-end analysis of the Netflix Movies & TV Shows dataset.  
+
+**Focus areas:**
 - Data cleaning and preprocessing
-- Exploratory Data Analysis (EDA)
-- Data Visualization
-- Insight extraction
-- Structured project documentation
-- Version control using Git and tracking with GitHub
-
-Each project applies real-world datasets to simulate practical data analysis scenarios.
-
-# Project Structure
-## Project 1 - Netflix Data Analysis (Completed)
-This project focuses on perfroming end-to-end analysis on the Netflix Movies & TV Shows dataset from Kaggle.
-
-Focus Areas:
-- Data cleaning and preprocessing
-- Content growth analysis
+- Content growth over time
 - Genre analysis
 - Country-wise distribution
-- Duration analysis
-- Rating trends
--> Detailed documentation available inside the project folder.
+- Duration and rating trends
 
+→ [View Project](./Project%201-Netflix%20Data%20Analytics)
 
-## Project 2 - Student Performance Analysis (Completed)
-This project focuses on conducting exploratory data analysis to understand the impact of gender, socioeconomic indicators and preparation on academic performance.
+### 2. Student Performance Analysis  
+**Status:** Completed  
 
-Focus Areas:
+Exploratory data analysis to understand factors affecting academic performance.
+
+**Focus areas:**
 - Gender-based performance comparison
-- Impact of lunch type
-- Effect of test preparation
+- Impact of lunch type and test preparation
 - Score distribution analysis
 - Correlation between subjects
--> Detailed documentation available inside the project folder.
 
-## Project 3 - (Planned)
-A larger business-oriented data project to apply accumulated skills in a more structured format.
+→ [View Project](./Project%202-Student%20Performance)
 
-# Tools & Technologies Used
+### 3. Olist E-commerce Analysis  
+**Status:** Completed / In Progress  
+
+Business-oriented analysis of the Brazilian e-commerce dataset (Olist).
+
+**Focus areas:**
+- Sales performance
+- Customer behavior
+- Product and category insights
+- Order and delivery analysis
+
+→ [View Project](./Project%203-Olist_Ecommerce)
+
+## Tools & Technologies
 - Python
 - Pandas
+- NumPy
 - Matplotlib
-- Numpy
 - Seaborn
 - VS Code
-- Git & Github
+- Git & GitHub
 
-# Skills Developed
-- Data cleaning and preprocessing techniques
+## Skills Demonstrated
+- Data cleaning and preprocessing
 - Handling missing and inconsistent data
 - Exploratory Data Analysis (EDA)
-- Working with date-time conversions
-- Data aggregation using 'groupby()'
-- Exploding multi-value categorical columns
+- Data aggregation and transformation
 - Data visualization for insight generation
-- Structured Git-based project tracking
 - Structured project documentation
+- Version control with Git
 
-# 20-Day Goal
-- Build strong foundation in data analytics
-- Complete 2 mini projects
-- Complete 1 main business-oriented project
-- Strengthen analytical thinking
-- Prepare a professional GitHub portfolio
+## Author
+**Bhola Bahadur Basnet**  
+Python Data Analyst | Data Cleaning, EDA & Visualization
 
-# Current Status
-✅ Project 1 Completed - (Netflix Data Analysis) 
-✅ Project 2 Completed - (Students Performance Analysis) 
-⏳ Preparing for Project 3

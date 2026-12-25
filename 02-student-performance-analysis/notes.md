@@ -1,33 +1,34 @@
-# Project 2 - Student Performance Analysis
+# Student Performance Analysis
 
-## Project Summary
+## Data Exploration
+- Loaded the Students Performance dataset from Kaggle
+- Inspected dataset structure, data types, and summary statistics
+- Confirmed zero missing values
+- Explored  basic distributions of categorical and numerical features
+- Created an overall average score column for further analysis
 
-### Dataset Inspection
-- Shape: (1000,8)
-- No missing values found
-- Data types properly structures
+## Gender Analysis
+- Compared average scores in Math, Reading, and Writing by gender
+- Observed that male students scored higher in Math
+- Female students scored higher in Reading and Writing
+- Examined gender distribution and score variation using boxplots
 
-### Observations
-#### Gender Distribution
-- Female students are slightly more than male students.
-- Males perform better in math.
-- Females perform better in reading and writing.
+## Lunch Type Analysis
+- Analyzed performance differences between standard lunch and free/reduced lunch groups
+- Students with standard lunch consistently scored higher on average
+- Highlighted the potential influence of socioeconomic factors on academic outcomes
 
-#### Lunch Type
-- Students with standard lunch performed better than free/reduced lunch.
-- Free/reduced lunch students have lower average scores.
+## Test Preparation Analysis
+- Compared performance between students who completed the test preparation course and those who did not
+- Students who completed the course achieved higher average scores across all subjects
+- Demonstrated the positive impact of structured preparation on academic performance
 
-#### Test Preparation
-- Students who completed test preparation course scored higher.
-- Clear academic benefit from structured preparation.
+#### Correlation Analysis
+- Calculated correlation coefficients between Math, Reading, and Writing scores
+- Found strong positive correlation between Reading and Writing
+- Observed moderate-to-strong correlations involving Math
+- Confirmed that strong performance in one subject is generally associated with strong performance in others
 
-#### Correlation
-- Reading and writing scores are strongly correlated.
-- Math is moderately correlated with both reading and writing.
-
-## Learning Points
-- Not all datasets require heavy cleaning - some are already structured.
-- 'groupby()' is powerful for comparing categories.
-- Business insight comes from comparison, not just averages.
-- Writing observations improve analytical thinking.
-- Applied correlation heatmap for relationship analysis.
+## Overall Findings
+- Academic outcomes are influenced by both preparation and socioeconomic indicators
+- Test preparation course completion and access to better resources (lunch type) show measurable positive effects

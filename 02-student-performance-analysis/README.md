@@ -1,11 +1,11 @@
 # Student Performance Analysis
 
 ## Project Overview
-This project analyzes student academic performance using a real-world dataset.
-The goal is to identify patterns and relationships between academic scores and factors such as gender, lunch type and test preparation course.
+This project performs exploratory data analysis on a real-world student academic performance dataset.  
+The goal is to identify patterns and relationships between academic scores and key factors such as gender, lunch type, and test preparation course.
 
 ## Objectives
-- To analyze score distribution across subjects (Math, Reading, Writing)
+- To analyze score distribution across subjects (Math, Reading, and Writing)
 - To examine the effect of gender on academic performance
 - To evaluate the impact of lunch type on scores
 - To determine whether completing test preparation course improves results
@@ -64,10 +64,10 @@ The goal is to identify patterns and relationships between academic scores and f
 02-student-performance-analysis/ 
 ├── data/ 
 ├── images/ 
-├── student_analysis.py 
-├── correlation_analysis.py 
+├── scripts/ 
 ├── notes.md 
-└── README.md
+├── README.md
+└── requirements.txt
 
 ## Skills Demonstrated
 - Data exploration and cleaning

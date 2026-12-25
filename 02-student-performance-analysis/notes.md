@@ -31,4 +31,4 @@
 
 ## Overall Findings
 - Academic outcomes are influenced by both preparation and socioeconomic indicators
-- Test preparation course completion and access to better resources (lunch type) show measurable positive effects
+- Test preparation course completion and access to better resources (lunch type) show measurable positive effects.

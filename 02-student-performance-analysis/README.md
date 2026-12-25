@@ -5,7 +5,7 @@ This project performs exploratory data analysis on a real-world student academic
 The goal is to identify patterns and relationships between academic scores and key factors such as gender, lunch type, and test preparation course.
 
 ## Objectives
-- To analyze score distribution across subjects (Math, Reading, and Writing)
+- To analyze score distribution across subjects (Math, Reading and Writing)
 - To examine the effect of gender on academic performance
 - To evaluate the impact of lunch type on scores
 - To determine whether completing test preparation course improves results

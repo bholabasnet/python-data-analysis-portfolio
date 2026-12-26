@@ -11,7 +11,7 @@ __pycache__/
 .DS_Store
 Thumbs.db
 
-# Data files
+# Large Data files 
 data/
 *.csv
 *.xlsx

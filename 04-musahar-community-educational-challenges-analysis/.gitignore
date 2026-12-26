@@ -10,4 +10,6 @@ __pycache__/
 .DS_Store
 Thumbs.db
 
-data/
+# Data files
+*.csv
+data/*.csv
